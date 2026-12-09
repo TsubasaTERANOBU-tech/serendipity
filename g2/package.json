@@ -1,0 +1,17 @@
+{
+  "name": "serendipity-g2",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@evenrealities/even_hub_sdk": "0.0.16"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0",
+    "@evenrealities/evenhub-cli": "latest"
+  }
+}
